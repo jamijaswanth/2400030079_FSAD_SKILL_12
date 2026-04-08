@@ -1,0 +1,5 @@
+package com.fsad.controller;
+
+public class StudentController {
+
+}

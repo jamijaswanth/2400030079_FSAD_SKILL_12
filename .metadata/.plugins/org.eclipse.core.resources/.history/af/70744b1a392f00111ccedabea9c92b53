@@ -1,0 +1,5 @@
+package com.fsad.service;
+
+public class StudentService {
+
+}
